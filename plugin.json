@@ -1,0 +1,18 @@
+{
+  "name": "Pipez",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Ppez",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Organ",
+  "file32": "VST/pipez-arm32.so",
+  "file64": "VST/pipez-arm64.so",
+  "description": "A church organ built pipe family by pipe family: twenty-four stops on Great, Swell and Pedal, couplers, two tremulants, a swell box, a crescendo knob, wind that sags and breathes, pipes that chiff as they speak, four historic temperaments, a spinning bell star and a stone church to play it in.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

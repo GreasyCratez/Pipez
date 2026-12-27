@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "pipez",
+  "kind": "instrument",
+  "style": "keys-organ",
+  "family": "Synth",
+  "tags": [
+    "organ",
+    "keys",
+    "additive"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
